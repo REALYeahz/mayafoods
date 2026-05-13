@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="home.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <title>MAYAFOODS | Home</title>
+  </head>
+  <body>
+    <header>
+      <nav class="profile">
+        <h1>MAYA<span>FOODS</span></h1>
+        <i
+          id="profile"
+          class="fa-regular fa-user fa-lg"
+          style="color: #ffffff"
+        ></i>
+        <i id="search" class="fa-solid fa-magnifying-glass fa-lg"></i>
+        <input class="search" type="search" placeholder="Search Foods" />
+        <i
+          id="cart"
+          class="fa-solid fa-cart-shopping fa-lg"
+          style="color: #f7f7f7"
+        ></i>
+        <a class="login" href="#">Log In</a>
+      </nav>
+      <img src="pictures/logo.png" alt="" class="logo" />
+      <nav class="navbar">
+        <a class="home" href="#">Home</a>
+        <a class="nav" href="shop.html">Shop</a>
+        <a class="nav" href="#">About</a>
+        <a class="nav" href="#">Contact Us</a>
+        <a class="nav" href="#">Feedback</a>
+      </nav>
+      <nav class="free-ship">
+        <p>Free Shipping When You Use The Code "MAYA"!</p>
+      </nav>
+    </header>
+
+    <main>
+      <div class="arrival-sect">
+        <p class="new-arrival">NEW ARRIVAL!</p>
+        <img class="food1" src="pictures/food.webp" alt="Tickling Timur" />
+        <img class="food2" src="pictures/food.webp" alt="Tickling Timur" />
+        <p class="food-title">TICKLING TIMUR STICKS</p>
+      </div>
+      <div class="bestseller-sect">
+        <p class="best-seller">BEST SELLERS</p>
+        <div class="card-sect">
+          <div class="card1">
+            <img class="sel_roti" src="pictures/SelRoti.jpg" alt="Sel Roti" />
+            <h2 class="card-title">SEL ROTI</h2>
+            <p class="card-price">$3.89</p>
+            <form action="">
+              <label for="quanity">Quanity:</label>
+              <input type="number" id="quanity" required min="1" />
+              <input
+                type="submit"
+                name="submit"
+                id="submit"
+                value="Add to Cart"
+              />
+            </form>
+          </div>
+          <div class="card2">
+            <img src="pictures/Momo.png" alt="" class="momos" />
+            <h2 class="card-title">MOMOS</h2>
+            <p class="card-price">$5.99</p>
+            <form action="">
+              <label for="quanity">Quanity:</label>
+              <input type="number" id="quanity" required min="1" />
+              <input
+                type="submit"
+                name="submit"
+                id="submit"
+                value="Add to Cart"
+              />
+            </form>
+          </div>
+          <div class="card3">
+            <img src="pictures/Yomari.jpg" alt="" class="yomari" />
+            <h2 class="card-title">YOMARI</h2>
+            <p class="card-price">$6.49</p>
+            <form action="">
+              <label for="quanity">Quanity:</label>
+              <input type="number" id="quanity" required min="1" />
+              <input
+                type="submit"
+                name="submit"
+                id="submit"
+                value="Add to Cart"
+              />
+            </form>
+          </div>
+          <a class="food-cate-button" href="shop.html">GO TO STORE</a>
+        </div>
+        <div class="best-site">
+          <h2 class="best_site-title">WHY CHOOSE US?</h2>
+          <p class="best-desc">
+            <span id="maya">MAYA</span><span id="mayafoods">FOODS</span> is
+            Nepals #1 Online Market District, which offers the best quality
+            foods. We ship our foods worldwide discreetly in airtight packaging
+            via Xpress Post.
+          </p>
+          <div class="reviews">
+            <div class="reviews-card1">
+              <h2>Brownie</h2>
+              <p>
+                <span>"</span>This website is amazing! Fast shipping and the
+                Momo's are great!<span>"</span>
+              </p>
+            </div>
+            <div class="reviews-card2">
+              <h2>Rojina</h2>
+              <p>
+                <span>"</span>I LOVE MY BOYFRIEND I DON'T CARE ABOUT THIS
+                WEBSITE BESIDES MY BOYFRIEND<span>"</span>
+              </p>
+              - Josh <span>"</span>Hopefully this is true :&#41;<span>"</span>
+            </div>
+            <div class="reviews-card3">
+              <h2>Sophie</h2>
+              <p>
+                <span>"</span>Got my package fast and the support is very nice
+                and easy to talk to, highly recommend!<span>"</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="footer-container">
+        <div class="store">
+          <h2 class="footer-title">STORE</h2>
+          <p></p>
+          <ul>
+            <a href="shop.html"><li>Shop All</li></a>
+            <a href="#"><li>Shipping & Returns</li></a>
+            <a href="#"><li>Store Policy</li></a>
+          </ul>
+        </div>
+        <div class="information">
+          <h2 class="footer-title">INFORMATION</h2>
+          <ul>
+            <a href="#"><li>Contact Us At:</li></a>
+            <ul>
+              <li id="email">roseyisbeautiful@gmail.com</li>
+            </ul>
+            <a href="#"><li>About Us</li></a>
+          </ul>
+        </div>
+        <div class="email">
+          <h2 class="footer-title">EMAIL</h2>
+          <form action="">
+            <input type="email" placeholder="Enter Email" required />
+            <input type="submit" class="email-button" value="SUBSCRIBE NOW" />
+          </form>
+        </div>
+        <p class="copyright">
+          &#169; 2024 Market District (MAYAFOODS). All Rights Reserved.
+        </p>
+      </div>
+    </footer>
+
+    <!-- REFERENCE: https://www.nepalfoodsonline.co.uk/ -->
+    <script
+      src="https://kit.fontawesome.com/6826c16e79.js"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

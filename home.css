@@ -1,0 +1,474 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    height: 260vh;
+}
+
+h1 {
+    color: crimson;
+    position: absolute;
+    font-size: 30px;
+    margin-top: 5px;
+    margin-left: 18%;
+    font-family: 'Montserrat', sans-serif;
+}
+
+span {
+    color: #00a6fb;
+}
+
+.search {
+    background-color: #fff;
+    display: flex;
+    border: none;
+    margin-left: 65%;
+    margin-top: 10px;
+    font-size: 18px;
+    padding-left: 40px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    width: 250px;
+}
+
+.search::placeholder {
+    font-size: 18px;
+}
+
+#search {
+    position: absolute;
+    margin-left: 78rem;
+    padding-top: 23px;
+}
+
+#profile {
+    position: absolute;
+    margin-left: 76em;
+    padding-top: 23px;
+    cursor: pointer;
+}
+
+#cart {
+    position: absolute;
+    margin-left: 81em;
+    margin-top: -15.5px;
+    cursor: pointer;
+}
+
+.login {
+    color: #fff;
+    text-decoration: none;
+    font-size: 22px;
+    margin-left: 81%;
+    margin-top: -29px;
+    position: absolute;
+    font-family: 'Roboto', sans-serif;
+}
+
+.login::before {
+    content: '';
+    position: absolute;
+    height: 1px;
+    width: 0px;
+    top: 100%;
+    background-color: #fff;
+    transition: .3s;
+}
+
+.login:hover::before {
+    width: 100%;
+}
+
+.profile {
+    background-color: #151b29;
+    position: fixed;
+    width: 100%;
+    height: 50px;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 15%;
+    margin-top: 3%;
+}
+
+.navbar {
+    display: flex;
+    position: absolute;
+    width: 40%;
+    justify-content: space-between;
+    margin-left: 30%;
+    margin-top: 10px;
+    font-size: 32px;
+}
+
+.navbar a {
+    position: relative;
+    color: #00a6fb;
+    text-decoration: none;
+    font-family: 'Roboto', sans-serif;
+}
+
+.nav::before {
+    content: '';
+    position: absolute;
+    height: 2px;
+    width: 0;
+    top: -1px;
+    left: 0;
+    background-color: rgb(226, 28, 33);
+    transition: .3s;
+}
+
+.nav:hover::before {
+    width: 100%;
+}
+
+.home {
+    content: '';
+    height: 2px;
+    top: -1px;
+    left: 0;
+    background-color: rgb(226, 28, 33);
+}
+
+.free-ship {
+    width: 100%;
+    background-color: rgb(226, 28, 33);
+    height: 50px;
+    margin-top: 3%;
+    padding-top: 1px;
+}
+
+.free-ship p {
+    color: #fff;
+    font-size: 22px;
+    text-align: center;
+    margin-top: 11px;
+    font-family: 'Roboto', sans-serif;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.arrival-sect {
+    background: url(pictures/background.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 700px;
+}
+
+.food1 {
+    display: inline-block;
+    margin-top: 4%;
+    margin-left: 30%;
+}
+
+.food2 {
+    margin-left: 10%;
+    display: inline-block;
+}
+
+.new-arrival {
+    color: rgb(226, 28, 33);
+    font-weight: 700;
+    font-size: 42px;
+    padding-top: 3%;
+    border: none;
+    width: 20%;
+    margin-left: 42.7%;
+    font-family: 'Roboto', sans-serif;
+}
+
+.food-title {
+    color: rgb(226, 28, 33);
+    font-weight: 700;
+    font-size: 42px;
+    margin-top: 3%;
+    border: none;
+    width: 30%;
+    margin-left: 37.5%;
+    font-family: 'Roboto', sans-serif;
+}
+
+.bestseller-sect {
+    border: none;
+    height: 100vh;
+}
+
+.best-seller {
+    display: block;
+    color: rgb(226, 28, 33);
+    font-weight: 700;
+    font-family: 'Roboto', sans-serif;
+    font-size: 42px;
+    text-align: center;
+    margin-bottom: 5%;
+    margin-top: 3%;
+}
+
+.card1, .card2, .card3 {
+    border: none;
+    width: 400px;
+    height: 400px;
+    transition: .3s;
+    margin-bottom: 8.4%;
+}
+
+.card1:hover, .card2:hover, .card3:hover {
+    transform: scale(1.05);
+}
+
+.card-sect {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.sel_roti, .momos, .yomari {
+    margin-top: 0px;
+    width: 250px;
+    height: 185px;
+    transition: .3s;
+}
+
+.card1 {
+    margin-left: 20%;
+}
+
+.card3 {
+    margin-right: 20%;
+}
+
+.card-title {
+    color: #000;
+    font-size: 32px;
+    margin-top: 5%;
+    text-align: center;
+    font-family: 'Roboto', sans-serif;
+}
+
+.card-price {
+    color: rgb(226, 28, 33);
+    text-align: center;
+    font-size: 28px;
+    margin-top: 1rem;
+    margin-bottom: 5%;
+}
+
+label[for="quanity"] {
+    margin-left: 38%;
+}
+
+input[type="number"] {
+    width: 30px;
+    padding: 3px 0px;
+}
+
+.card-sect input[type="submit"] {
+    margin-left: 17%;
+    margin-top: 5%;
+    padding: 15px 85px;
+    display: block;
+    border-radius: 5px;
+    background-color: rgb(226, 28, 33);
+    border: none;
+    color: #fff;
+    font-size: 16px;
+    font-family: 'Roboto', sans-serif;
+}
+
+input[type="submit"]:hover {
+    opacity: 0.85;
+    cursor: pointer;
+}
+
+.food-cate-button {
+    color: #fff;
+    font-size: 16px;
+    position: absolute;
+    padding: 20px 455px;
+    margin-top: 23.5%;
+    margin-left: 0.2.5%;
+    border: none;
+    background-color: #151b29;
+    transition: .3s;
+    border-radius: 5px;
+    font-family: 'Roboto', sans-serif;
+    text-decoration: none;
+}
+
+.food-cate-button:hover {
+    opacity: 0.85;
+    transform: scale(1.02);
+    cursor: pointer;
+}
+
+.best-site {
+    border: none;
+    width: 100%;
+    height: 600px;
+    background: url(pictures/background.jpg) no-repeat;
+    /* background-size: cover; */
+    background-position: center;
+    background-size: 85%;
+}
+
+.best_site-title {
+    font-size: 42px;
+    font-weight: 700;
+    color: rgb(226, 28, 33);
+    text-align: center;
+    font-family: 'Roboto', sans-serif;
+    padding-top: 1%;
+}
+
+footer {
+    margin-top: 20%;
+    border: none;
+    width: 100%;
+    height: 275px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-evenly;
+    margin-left: 7.5%;
+    border: none;
+    background-color: #151b29;
+    width: 85%;
+    height: 250px;
+}
+
+.footer-container h2 {
+    color: rgb(226, 28, 33);
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+.footer-title {
+    text-decoration: underline;
+}
+
+.footer-container li {
+    list-style: none;
+    font-size: 16px;
+    color: #fff;
+    font-weight: 400;
+    margin-bottom: 5px;
+}
+
+.footer-container a {
+    text-decoration: none;
+}
+
+.footer-container a:hover {
+    opacity: 0.85;
+}
+
+.copyright {
+    position: absolute;
+    color: #fff;
+    margin-top: 200px;
+    margin-left: 40px;
+}
+
+.email input {
+    position: absolute;
+    padding: 10px 20px;
+    border: none;
+}
+
+.email-button {
+    position: absolute;
+    margin-top: 50px;
+    width: 209px;
+    border: none;
+}
+
+.email-button:hover {
+    opacity: 0.85;
+}
+
+#email {
+    color: lightgray;
+    margin-left: 20px;
+    margin-bottom: 3px;
+}
+
+#mayafoods {
+    color:#00a6fb;
+    font-weight: 700;
+    font-family: 'Roboto', sans-serif;
+    text-decoration: underline;
+}
+
+#maya {
+    color: #151b29;
+    font-weight: 700;
+    font-family: 'Roboto', sans-serif;
+    text-decoration: underline;
+}
+
+.best-desc {
+    font-size: 32px;
+    color: white;
+    text-align: center;
+    width: 1000px;
+    margin-left: 23%;
+    margin-top: 2%;
+    font-family: 'Roboto', sans-serif;
+}
+
+.reviews {
+    display: flex;
+    border: none;
+    justify-content: space-evenly;
+    width: 85%;
+    height: 56.5%;
+    margin-left: 7.5%;
+    margin-top: 1%;
+}
+
+.reviews-card1, .reviews-card2, .reviews-card3 {
+    border: none;
+    background-color: #151b29;
+    border-radius: 25px;
+    width: 20%;
+}
+
+.reviews-card1 {
+    margin-left: 10%;
+}
+
+.reviews-card3 {
+    margin-right: 10%;
+}
+
+.reviews div h2 {
+    text-align: center;
+    color: rgb(226, 28, 33);
+    font-family: 'Roboto', sans-serif;
+    margin-top: 2%;
+    padding-bottom: 10px;
+    border-bottom: 1px solid gray;
+    margin-bottom: 15%;
+}
+
+.reviews-card1, .reviews-card2, .reviews-card3 p {
+    color: gray;
+    text-align: center;
+    font-style: italic;
+}
+
+.reviews span {
+    color: gray;
+    font-style: italic;
+}
